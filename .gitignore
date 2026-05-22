@@ -1,0 +1,48 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.crt
+id_rsa
+id_rsa.*
+secrets.local.*
+
+# ---- Terraform ----
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# ---- AWS CLI install artifacts ----
+/aws
+awscliv2.zip
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+venv/
+.venv/
+*.egg-info/
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---- Misc local notes ----
+system_desgin.odp
+Dockerfile-no-wsgi

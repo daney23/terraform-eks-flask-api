@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello-world-rest-api-deployment
+  labels:
+    app: hello-world-rest-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: hello-world-rest-api
+  template:
+    metadata:
+      labels:
+        app: hello-world-rest-api
+    spec:
+      containers:
+      - name: hello-world-rest-api
+        image: <your-dockerhub-user>/hello-world-api:latest
+        ports:
+        - containerPort: 3000
